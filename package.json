@@ -1,0 +1,12 @@
+{
+  "name": "sonar-test-repo",
+  "version": "1.0.0",
+  "description": "Test repository for SonarQube and GitHub integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["test", "sonar", "demo"],
+  "author": "",
+  "license": "MIT"
+}
